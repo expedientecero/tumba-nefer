@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#14264a">
+<title>Tu cartucho — La tumba de Nefer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2314264a'/%3E%3Cpath d='M16 4l10 24H6z' fill='%23d4a23a'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/lora-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body>
+<header class="top"><a href="../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><nav class="menu"><a href="../">Índice</a><a href="../expediente/">Expediente</a><a href="../cartucho/">Tu cartucho</a></nav></header>
+<div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
+<main class="wrap">
+<div class="title"><span>TU CARTUCHO ·</span><h1>Tu nombre como lo escribiría un escriba</h1></div>
+<p class="ref">Con la tabla «Los signos que suenan» del libro (pág. 6)</p>
+<section class="sheet cart-app" aria-labelledby="h-n"><h2 id="h-n"><i aria-hidden="true">𓏞</i>Escribe tu nombre</h2>
+<p class="nota-c">En el enigma 1, Ada te dibuja una paleta de escriba porque no sabe cómo se escribe tu nombre. Aquí puedes escribirlo tú.</p>
+<form id="fn" class="comp" autocomplete="off"><label>Tu nombre<input id="nombre" maxlength="18" autocomplete="off" spellcheck="false" placeholder="Por ejemplo, Nefer"></label>
+<label class="chk"><input type="checkbox" id="rtl"> Escribirlo de derecha a izquierda, como en muchas inscripciones</label></form>
+<div class="cart-out"><canvas id="lienzo" width="720" height="360" role="img" aria-label="Tu nombre en jeroglíficos dentro de un cartucho"></canvas></div>
+<div class="cart-btns"><button id="bajar" type="button">Descargar imagen</button></div>
+<div id="desglose" class="desglose"></div>
+<p class="nota-c">Como avisa la doctora Ashby en el libro, esta tabla es una ayuda para principiantes y no una gramática: los egipcios no escribían las vocales como nosotros. Las letras que no están en la tabla, como la Ñ, se escriben con la más parecida.</p>
+</section>
+</main>
+<div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
+<footer class="foot">Servicio de Antigüedades de Egipto · Documento de campo</footer>
+<script src="../assets/juego.js"></script><script>const TABLA={"A": "𓄿", "B": "𓃀", "C": "𓎡", "K": "𓎡", "D": "𓂧", "E": "𓇋", "I": "𓇋", "F": "𓆑", "V": "𓆑", "G": "𓎼", "H": "𓎛", "J": "𓆓", "L": "𓃭", "M": "𓅓", "N": "𓈖", "O": "𓍯", "P": "𓊪", "Q": "𓈎", "R": "𓂋", "S": "𓋴", "T": "𓏏", "U": "𓅱", "W": "𓅱", "X": "𓎡𓋴", "Y": "𓇌", "Z": "𓊃"},NOMBRES={"A": "buitre", "B": "pierna", "C": "cesta con asa", "K": "cesta con asa", "D": "mano", "E": "junco florido", "I": "junco florido", "F": "víbora cornuda", "V": "víbora cornuda", "G": "soporte de jarra", "H": "cuerda trenzada", "J": "cobra", "L": "león tumbado", "M": "búho", "N": "línea de agua", "O": "lazo de cuerda", "P": "taburete", "Q": "ladera", "R": "boca", "S": "tela doblada", "T": "pan", "U": "polluelo de codorniz", "W": "polluelo de codorniz", "X": "cesta y tela doblada", "Y": "dos juncos", "Z": "cerrojo"};
+{const $=s=>document.getElementById(s),cv=$('lienzo'),cx=cv.getContext('2d');
+const limpia=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/[^A-Z]/g,'');
+function dibuja(){const nom=limpia($('nombre').value)||'NEFER';const rtl=$('rtl').checked;
+let signos=[];for(const ch of nom){const g=TABLA[ch];if(g)signos.push(...[...g])}
+const fs=86,pad=60,anchoS=fs*0.95,W=Math.max(420,signos.length*anchoS+pad*2+40),H=280;
+cv.width=W;cv.height=H+80;cx.clearRect(0,0,cv.width,cv.height);
+cx.fillStyle='#f3e6c6';cx.fillRect(0,0,cv.width,cv.height);
+const x0=20,y0=30,w=W-60,h=H-60,rr=h/2;cx.lineWidth=7;cx.strokeStyle='#1f3a6b';
+cx.beginPath();cx.moveTo(x0+rr,y0);cx.lineTo(x0+w-rr,y0);cx.arc(x0+w-rr,y0+rr,rr,-Math.PI/2,Math.PI/2);cx.lineTo(x0+rr,y0+h);cx.arc(x0+rr,y0+rr,rr,Math.PI/2,Math.PI*1.5);cx.stroke();
+cx.lineWidth=9;cx.beginPath();cx.moveTo(x0+w+18,y0);cx.lineTo(x0+w+18,y0+h);cx.stroke();
+cx.fillStyle='#2a1d10';cx.font=fs+'px Jeroglificos';cx.textBaseline='middle';
+const total=signos.length*anchoS,inicio=x0+(w-total)/2;
+signos.forEach((g,i)=>{const pos=rtl?signos.length-1-i:i;const x=inicio+pos*anchoS+anchoS/2;cx.save();cx.translate(x,y0+h/2+4);if(rtl)cx.scale(-1,1);cx.textAlign='center';cx.fillText(g,0,0);cx.restore()});
+cx.fillStyle='#a8432a';cx.font='bold 22px Typewriter, monospace';cx.textAlign='center';cx.fillText(nom,W/2,H+36);
+cx.fillStyle='#6e5636';cx.font='italic 16px Lora, serif';cx.fillText('La tumba de Nefer · Expedición Ashby, 1923',W/2,H+62);
+$('desglose').innerHTML=[...nom].filter(c=>TABLA[c]).map(c=>`<span><b class="h">${TABLA[c]}</b>${c} · ${NOMBRES[c]}</span>`).join('')}
+$('fn').addEventListener('input',dibuja);$('fn').addEventListener('submit',e=>e.preventDefault());
+$('bajar').onclick=()=>{const a=document.createElement('a');a.download='mi-cartucho-nefer.png';a.href=cv.toDataURL('image/png');a.click()};
+(document.fonts?document.fonts.load('86px Jeroglificos','𓄿').then(dibuja):Promise.resolve()).then(dibuja).catch(dibuja);dibuja();}
+</script>
+</body></html>

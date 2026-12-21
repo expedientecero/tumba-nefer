@@ -5,8 +5,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2314264a'/%3E%3Cpath d='M16 4l10 24H6z' fill='%23d4a23a'/%3E%3C/svg%3E">
 <link rel="preload" href="../../assets/fonts/lora-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/style.css"></head>
-<body>
-<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><span>Enigma 14 de 26</span></header>
+<body data-n="14">
+<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><nav class="menu"><a href="../../">Índice</a><a href="../../expediente/">Expediente</a><a href="../../cartucho/">Tu cartucho</a></nav></header>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <main class="wrap">
 <section class="hero" aria-label="Cabecera del enigma">
@@ -23,19 +23,29 @@
 </section>
 <section class="sheet" aria-labelledby="h-e"><h2 id="h-e"><i aria-hidden="true">𓁹</i>Evidencia</h2>
 <figure class="ev"><div class="doc libreta"><div class="cab">Tus notas del día 17</div><p>«Vigas de acacia para apuntalar la losa. Cada una: 6 codos y 2 palmos de largo; sección cuadrada de 1 palmo y 2 dedos de lado.»</p><p class="firma-nota">1 codo = 7 palmos = 52,5 cm · 1 palmo = 4 dedos = 7,5 cm · 1 dedo = 1,875 cm</p></div><figcaption><b>Tu cuaderno de campo</b>Lo que anotaste el día que colocaron las vigas, en medidas egipcias, y las equivalencias del plano de la tumba.</figcaption></figure></section>
+<section class="sheet" aria-labelledby="h-c"><h2 id="h-c"><i aria-hidden="true">𓂀</i>Comprueba tu respuesta</h2>
+<p class="nota-c">Opcional. Escribe lo que tienes en tu hoja de resolución: la web te dice si vas bien sin enseñarte la solución.</p>
+<form id="comprobar" class="comp" data-hp="e469f163f2c7d5f0f94a9f2ba981bab2d1399f7c8186c1a5b6458e0362e7ac6b" data-hc="f14a0ce7db705487e1f5bc3bc53bf930a3174fabbb29a07815e735becd92dd50" autocomplete="off">
+<label>Palabra-llave<input id="palabra" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><label>Cifra<input id="cifra" inputmode="numeric" autocomplete="off" spellcheck="false"></label>
+<button type="submit">Comprobar</button></form>
+<p id="veredicto" class="veredicto" aria-live="polite"></p>
+<div id="marcador" class="marcador" aria-live="polite"></div></section>
 <section class="sheet hints" aria-labelledby="h-p"><h2 id="h-p"><i aria-hidden="true">𓋹</i>Pistas</h2>
-<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden.</p>
-<details><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>6 codos son 6 × 52,5 = 315 cm, y 2 palmos son 2 × 7,5 = 15 cm.</p></div></details>
-<details><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Para la sección: 1 palmo son 7,5 cm y 2 dedos son 2 × 1,875 = 3,75 cm.</p></div></details>
-<details class="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
+<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden. Cada pista que abras antes de acertar te cuesta un escarabajo.</p>
+<details data-k="p1"><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>6 codos son 6 × 52,5 = 315 cm, y 2 palmos son 2 × 7,5 = 15 cm.</p></div></details>
+<details data-k="p2"><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Para la sección: 1 palmo son 7,5 cm y 2 dedos son 2 × 1,875 = 3,75 cm.</p></div></details>
+<details class="sol" data-k="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
 <div class="grid"><div><span class="k">Cifra</span><div class="v">330</div></div>
 <div><span class="k">Palabra-llave</span><div class="v">MANO</div></div></div>
 <p>El día 17 cada viga medía 315 + 15 = 330 cm de largo y 7,5 + 3,75 = 11,25 cm de lado. Hoy miden exactamente lo mismo: están enteras. Si la losa las hubiera vencido estarían partidas o aplastadas; en cambio, tienen los extremos rozados y marcas de cuerda, como cuando se saca una viga tirando de ella. Alguien las retiró a mano antes de que bajara la losa.</p></div></details>
 <details class="sobre"><summary><span class="flap" aria-hidden="true"></span><svg class="lacre" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="lw" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#d0473b"/><stop offset=".55" stop-color="#9e1f1a"/><stop offset="1" stop-color="#5e0d0a"/></radialGradient><radialGradient id="li" cx="60%" cy="65%" r="60%"><stop offset="0" stop-color="#8a1813"/><stop offset="1" stop-color="#6d110d"/></radialGradient></defs><path fill="url(#lw)" d="M50 3c8 0 11 4 17 6s12 1 16 7 1 10 4 16 9 9 8 17-7 10-8 17 2 12-4 17-11 2-17 6-9 8-16 8-10-5-17-8-12 0-16-6-1-11-4-17-8-8-8-15 6-11 7-17-1-12 4-17 11-3 17-7 9-7 17-7z"/><circle cx="50" cy="51" r="31" fill="url(#li)" stroke="#c0453a" stroke-width="1.2"/><circle cx="50" cy="51" r="26.5" fill="none" stroke="#5e0d0a" stroke-width="1.4" stroke-dasharray="2 2.2"/><text x="50" y="64" text-anchor="middle" font-family="Jeroglificos" font-size="36" fill="#f2a493" stroke="#4d0907" stroke-width=".6">𓅃</text></svg><span class="lbl">Desenlace<small>Sobre sellado · ábrelo solo después de resolver</small></span></summary><div class="carta"><p>La losa no venció a las vigas: alguien las sacó. Y una losa de dos toneladas no baja sola porque le quiten los puntales: si llevaba tres mil años alzada, algo la sostenía. Algo que alguien sabía cómo soltar. Miras el sobre con los granos de arena roja que has recogido al pie de las músicas. Luego miras a las músicas. Te devuelven la mirada, tocando sus instrumentos en silencio, como desde hace tres mil años.</p></div></details>
+
+<details class="saber"><summary><span class="ico" aria-hidden="true">𓏞</span><span>Saber más · El codo real<small>La historia real detrás del enigma</small></span></summary><div class="in"><p>El codo real egipcio se dividía en 7 palmos de 4 dedos, 28 dedos en total, y es la medida estándar más antigua que conocemos. Las varas de medir que se conservan miden entre 52,3 y 52,9 cm. La del arquitecto Maya, de la XVIII dinastía, mide 52,3 cm y está en el Louvre. El libro redondea a 52,5 cm.</p><p>Ya en la Piedra de Palermo, del Imperio Antiguo, la crecida del Nilo de un año del reinado del faraón Djer aparece anotada en codos y palmos: 6 codos y 1 palmo.</p><p class="fuentes-t">Fuentes</p><ul class="fuentes"><li><a href="https://en.wikipedia.org/wiki/Cubit" target="_blank" rel="noopener">Wikipedia · Cubit</a></li><li><a href="https://web.ujaen.es/investiga/egiptologia/journalarchitecture/downloads/JAEA1_Monnier_Petit_Tardy.pdf" target="_blank" rel="noopener">Journal of Ancient Egyptian Architecture · El codo como herramienta (PDF)</a></li></ul></div></details>
 <p class="back">Cuando hayas leído el desenlace, vuelve al libro para seguir la historia.</p>
 <nav class="nav"><a href="../13/">← Enigma 13</a><a href="../../">Índice</a><a href="../15/">Enigma 15 →</a></nav>
 </section>
 </main>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <footer class="foot">Servicio de Antigüedades de Egipto · Documento de campo</footer>
+<script src="../../assets/juego.js"></script>
 </body></html>

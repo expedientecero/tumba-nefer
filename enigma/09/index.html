@@ -5,8 +5,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2314264a'/%3E%3Cpath d='M16 4l10 24H6z' fill='%23d4a23a'/%3E%3C/svg%3E">
 <link rel="preload" href="../../assets/fonts/lora-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/style.css"></head>
-<body>
-<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><span>Enigma 9 de 26</span></header>
+<body data-n="9">
+<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><nav class="menu"><a href="../../">Índice</a><a href="../../expediente/">Expediente</a><a href="../../cartucho/">Tu cartucho</a></nav></header>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <main class="wrap">
 <section class="hero" aria-label="Cabecera del enigma">
@@ -23,19 +23,29 @@
 </section>
 <section class="sheet" aria-labelledby="h-e"><h2 id="h-e"><i aria-hidden="true">𓁹</i>Evidencia</h2>
 <figure class="ev"><div class="doc libreta"><div class="cab">Libreta de Dufresne</div><table><tr><th>Signo</th><th>Nombre</th><th>Valor</th></tr><tr><td class="h">𓏤</td><td>trazo</td><td>1</td></tr><tr><td class="h">𓎆</td><td>asa (herradura)</td><td>10</td></tr><tr><td class="h">𓍢</td><td>rollo de cuerda</td><td>100</td></tr></table><p class="firma-nota">«Se ponen juntos y se suman. Nada más sencillo.»</p></div><figcaption><b>Los números de Dufresne</b>Los tres signos que el inspector dibuja en su libreta delante de la lista de ofrendas.</figcaption></figure></section>
+<section class="sheet" aria-labelledby="h-c"><h2 id="h-c"><i aria-hidden="true">𓂀</i>Comprueba tu respuesta</h2>
+<p class="nota-c">Opcional. Escribe lo que tienes en tu hoja de resolución: la web te dice si vas bien sin enseñarte la solución.</p>
+<form id="comprobar" class="comp" data-hp="f72ba112fe0ae223c2c54e668ef98c40c5341527b7b5fa54925fba89ffa1de8e" data-hc="c31d62d9889d892826f950d03289ec9fccc73f252deb2cb5ba3dd11fcc56402c" autocomplete="off">
+<label>Palabra-llave<input id="palabra" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><label>Cifra<input id="cifra" inputmode="numeric" autocomplete="off" spellcheck="false"></label>
+<button type="submit">Comprobar</button></form>
+<p id="veredicto" class="veredicto" aria-live="polite"></p>
+<div id="marcador" class="marcador" aria-live="polite"></div></section>
 <section class="sheet hints" aria-labelledby="h-p"><h2 id="h-p"><i aria-hidden="true">𓋹</i>Pistas</h2>
-<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden.</p>
-<details><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>El pan tiene un rollo de cuerda y dos asas: 100 + 10 + 10 = 120. La jarra, tres asas y dos trazos: 32.</p></div></details>
-<details><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Las cuatro asas de las figurillas son 40. Para cada objeto, resta lo encontrado en la antecámara y en la cámara.</p></div></details>
-<details class="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
+<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden. Cada pista que abras antes de acertar te cuesta un escarabajo.</p>
+<details data-k="p1"><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>El pan tiene un rollo de cuerda y dos asas: 100 + 10 + 10 = 120. La jarra, tres asas y dos trazos: 32.</p></div></details>
+<details data-k="p2"><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Las cuatro asas de las figurillas son 40. Para cada objeto, resta lo encontrado en la antecámara y en la cámara.</p></div></details>
+<details class="sol" data-k="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
 <div class="grid"><div><span class="k">Cifra</span><div class="v">6</div></div>
 <div><span class="k">Palabra-llave</span><div class="v">ESCARABAJO</div></div></div>
 <div class="tabla"><table><thead><tr><th>Objeto</th><th>En la lista</th><th>Encontrados</th><th>Faltan</th></tr></thead><tbody><tr><td>Panes</td><td>120</td><td>120</td><td>0</td></tr><tr><td>Jarras de cerveza</td><td>32</td><td>32</td><td>0</td></tr><tr><td>Vasos de ungüento</td><td>6</td><td>6</td><td>0</td></tr><tr><td>Escarabajos de oro</td><td>1</td><td>0</td><td>1</td></tr><tr><td>Collares de cuentas</td><td>3</td><td>2</td><td>1</td></tr><tr><td>Amuletos de la vida</td><td>4</td><td>2</td><td>2</td></tr><tr><td>Pares de pendientes</td><td>2</td><td>1</td><td>1</td></tr><tr><td>Figurillas funerarias</td><td>40</td><td>39</td><td>1</td></tr></tbody></table></div></div></details>
 <details class="sobre"><summary><span class="flap" aria-hidden="true"></span><svg class="lacre" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="lw" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#d0473b"/><stop offset=".55" stop-color="#9e1f1a"/><stop offset="1" stop-color="#5e0d0a"/></radialGradient><radialGradient id="li" cx="60%" cy="65%" r="60%"><stop offset="0" stop-color="#8a1813"/><stop offset="1" stop-color="#6d110d"/></radialGradient></defs><path fill="url(#lw)" d="M50 3c8 0 11 4 17 6s12 1 16 7 1 10 4 16 9 9 8 17-7 10-8 17 2 12-4 17-11 2-17 6-9 8-16 8-10-5-17-8-12 0-16-6-1-11-4-17-8-8-8-15 6-11 7-17-1-12 4-17 11-3 17-7 9-7 17-7z"/><circle cx="50" cy="51" r="31" fill="url(#li)" stroke="#c0453a" stroke-width="1.2"/><circle cx="50" cy="51" r="26.5" fill="none" stroke="#5e0d0a" stroke-width="1.4" stroke-dasharray="2 2.2"/><text x="50" y="64" text-anchor="middle" font-family="Jeroglificos" font-size="36" fill="#f2a493" stroke="#4d0907" stroke-width=".6">𓅃</text></svg><span class="lbl">Desenlace<small>Sobre sellado · ábrelo solo después de resolver</small></span></summary><div class="carta"><p>Faltan seis piezas. Todas pequeñas, todas fáciles de esconder en un bolsillo. Y la única de la que no queda ninguna es un escarabajo de oro, del tamaño exacto del hueco del cofre. Dufresne cierra su libreta muy despacio.</p><p>—Una tumba intacta —repite—. Qué interesante. Tú piensas en otro escarabajo de oro. El que Harlan Whitcombe llevaba colgado del cuello.</p></div></details>
+
+<details class="saber"><summary><span class="ico" aria-hidden="true">𓏞</span><span>Saber más · Cómo contaban los egipcios<small>La historia real detrás del enigma</small></span></summary><div class="in"><p>El sistema jeroglífico era decimal pero no posicional: cada potencia de diez tenía su signo y se repetía tantas veces como hiciera falta. Un trazo valía 1; la traba de ganado, la «herradura» de Dufresne, 10; el rollo de cuerda, 100; la flor de loto, 1.000; un dedo, 10.000; un renacuajo, 100.000, y un hombre con los brazos alzados, un millón.</p><p>Para contar en el día a día, en papiro, los escribas usaban sobre todo la escritura hierática, con signos propios para cada cifra. Los jeroglíficos se reservaban para inscripciones como la lista de ofrendas de Nefer.</p><p class="fuentes-t">Fuentes</p><ul class="fuentes"><li><a href="https://en.wikipedia.org/wiki/Egyptian_numerals" target="_blank" rel="noopener">Wikipedia · Egyptian numerals</a></li><li><a href="https://www.maa.org/book/export/html/3432783" target="_blank" rel="noopener">MAA · Álbum fotográfico de la matemática egipcia</a></li></ul></div></details>
 <p class="back">Cuando hayas leído el desenlace, vuelve al libro para seguir la historia.</p>
 <nav class="nav"><a href="../08/">← Enigma 8</a><a href="../../">Índice</a><a href="../10/">Enigma 10 →</a></nav>
 </section>
 </main>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <footer class="foot">Servicio de Antigüedades de Egipto · Documento de campo</footer>
+<script src="../../assets/juego.js"></script>
 </body></html>

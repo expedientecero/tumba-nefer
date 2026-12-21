@@ -5,8 +5,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2314264a'/%3E%3Cpath d='M16 4l10 24H6z' fill='%23d4a23a'/%3E%3C/svg%3E">
 <link rel="preload" href="../../assets/fonts/lora-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/style.css"></head>
-<body>
-<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><span>Enigma 23 de 26</span></header>
+<body data-n="23">
+<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><nav class="menu"><a href="../../">Índice</a><a href="../../expediente/">Expediente</a><a href="../../cartucho/">Tu cartucho</a></nav></header>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <main class="wrap">
 <section class="hero" aria-label="Cabecera del enigma">
@@ -22,19 +22,29 @@
 <details class="tr"><summary>Transcripción</summary><p class="quote">«Es mi diario. Lo escribo en clave desde el colegio, para que nadie lo lea. Ni siquiera ella. Es el cifrado de la pocilga, el que usaban las chicas mayores del internado para pasarse notas: cada letra es el trozo de rejilla donde está metida, con su punto o sin él. Ahí tienes la clave. Lo escribí la noche del 18. No podía dormir por el viento y oí cosas, y las apunté porque lo apunto todo. Como ella. No sabía lo que significaba. No quería saberlo. Léelo tú. En voz alta no, por favor.»</p></details>
 </section>
 
+<section class="sheet" aria-labelledby="h-c"><h2 id="h-c"><i aria-hidden="true">𓂀</i>Comprueba tu respuesta</h2>
+<p class="nota-c">Opcional. Escribe lo que tienes en tu hoja de resolución: la web te dice si vas bien sin enseñarte la solución.</p>
+<form id="comprobar" class="comp" data-hp="0e32b6fd6d3142b3627cd708b426f35d3ab44347adfdbf9c9fe6efd78d1e08ee" data-hc="4b52115b0b8f993e6eb0c02bd5ba0ed3ff1388cc96a838123720086a0784e207" autocomplete="off">
+<label>Palabra-llave<input id="palabra" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><label>Cifra<input id="cifra" inputmode="numeric" autocomplete="off" spellcheck="false"></label>
+<button type="submit">Comprobar</button></form>
+<p id="veredicto" class="veredicto" aria-live="polite"></p>
+<div id="marcador" class="marcador" aria-live="polite"></div></section>
 <section class="sheet hints" aria-labelledby="h-p"><h2 id="h-p"><i aria-hidden="true">𓋹</i>Pistas</h2>
-<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden.</p>
-<details><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>El primer signo es una esquina con un punto, la de la L. La primera palabra es &quot;LA&quot;.</p></div></details>
-<details><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Las horas están escritas con letras, no con números: &quot;ONCE Y MEDIA&quot; y &quot;DOCE MENOS DIEZ&quot;.</p></div></details>
-<details class="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
+<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden. Cada pista que abras antes de acertar te cuesta un escarabajo.</p>
+<details data-k="p1"><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>El primer signo es una esquina con un punto, la de la L. La primera palabra es &quot;LA&quot;.</p></div></details>
+<details data-k="p2"><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Las horas están escritas con letras, no con números: &quot;ONCE Y MEDIA&quot; y &quot;DOCE MENOS DIEZ&quot;.</p></div></details>
+<details class="sol" data-k="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
 <div class="grid"><div><span class="k">Cifra</span><div class="v">20</div></div>
 <div><span class="k">Palabra-llave</span><div class="v">TÍA</div></div></div>
 <p>&quot;LA TIA SALIO A LAS ONCE Y MEDIA Y VOLVIO A LAS DOCE MENOS DIEZ.&quot; De las 23:30 a las 23:50: veinte minutos.</p></div></details>
 <details class="sobre"><summary><span class="flap" aria-hidden="true"></span><svg class="lacre" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="lw" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#d0473b"/><stop offset=".55" stop-color="#9e1f1a"/><stop offset="1" stop-color="#5e0d0a"/></radialGradient><radialGradient id="li" cx="60%" cy="65%" r="60%"><stop offset="0" stop-color="#8a1813"/><stop offset="1" stop-color="#6d110d"/></radialGradient></defs><path fill="url(#lw)" d="M50 3c8 0 11 4 17 6s12 1 16 7 1 10 4 16 9 9 8 17-7 10-8 17 2 12-4 17-11 2-17 6-9 8-16 8-10-5-17-8-12 0-16-6-1-11-4-17-8-8-8-15 6-11 7-17-1-12 4-17 11-3 17-7 9-7 17-7z"/><circle cx="50" cy="51" r="31" fill="url(#li)" stroke="#c0453a" stroke-width="1.2"/><circle cx="50" cy="51" r="26.5" fill="none" stroke="#5e0d0a" stroke-width="1.4" stroke-dasharray="2 2.2"/><text x="50" y="64" text-anchor="middle" font-family="Jeroglificos" font-size="36" fill="#f2a493" stroke="#4d0907" stroke-width=".6">𓅃</text></svg><span class="lbl">Desenlace<small>Sobre sellado · ábrelo solo después de resolver</small></span></summary><div class="carta"><p>La tía salió a las once y media y volvió a las doce menos diez. Las dos cartas que viste en la saca te hicieron creer que la doctora pasó la noche escribiendo en su tienda. No toda la noche. Mahmud habla despacio, en voz baja, como si cada palabra le pesara.</p><p>—Aquella noche, pasadas las once y media, la doctora pasó por delante de mi puesto camino de la tumba. Llevaba un pañuelo en la cabeza por la arena, pero era ella: su linterna de latón, su manera de andar. Volvió hacia las doce menos cuarto, deprisa. A la mañana siguiente, cuando el señor Whitcombe apareció muerto, no dije nada. Ella paga los jornales de mis hombres. Escribí &quot;sin novedad&quot; más tarde, y no quise firmarlo, porque no era verdad. —Te mira por fin a los ojos—. Y hay otra cosa. Desde hace semanas escribo al Museo de El Cairo sobre las cajas del señor Whitcombe, con mi primo del pueblo de mensajero. Por eso rondaba el almacén. Quería que esta tumba se quedara en Egipto. Ada no llora. Se queda mirando el senet con las piezas en la Casa del Renacer. Esa noche, ya acostado, oyes pasos sobre la arena junto a tu tienda, muy cerca, donde está tu caja de registro. Te incorporas y preguntas quién anda ahí. Los pasos se alejan, sin prisa, hacia el oeste. Hacia la primera tienda de la fila.</p></div></details>
+
+<details class="saber"><summary><span class="ico" aria-hidden="true">𓏞</span><span>Saber más · El cifrado de la pocilga<small>La historia real detrás del enigma</small></span></summary><div class="in"><p>El cifrado que usa Ada es muy antiguo. También se llama «cifrado masónico» porque los masones lo usaron desde comienzos del siglo XVIII para guardar en secreto sus ritos y su correspondencia. Hay incluso lápidas masónicas grabadas con él.</p><p>Como seguridad no vale mucho: es una simple sustitución de cada letra por un símbolo, y cualquiera que conozca la rejilla lo lee al momento. Por eso aparece tanto en libros infantiles de mensajes secretos y por eso lo usaban las chicas del internado de Ada.</p><p class="fuentes-t">Fuentes</p><ul class="fuentes"><li><a href="https://en.wikipedia.org/wiki/Pigpen_cipher" target="_blank" rel="noopener">Wikipedia · Pigpen cipher</a></li><li><a href="https://www.nist.gov/document/ccawpigpencipherpdf" target="_blank" rel="noopener">NIST · Pigpen Cipher (PDF)</a></li></ul></div></details>
 <p class="back">Cuando hayas leído el desenlace, vuelve al libro para seguir la historia.</p>
 <nav class="nav"><a href="../22/">← Enigma 22</a><a href="../../">Índice</a><a href="../24/">Enigma 24 →</a></nav>
 </section>
 </main>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <footer class="foot">Servicio de Antigüedades de Egipto · Documento de campo</footer>
+<script src="../../assets/juego.js"></script>
 </body></html>

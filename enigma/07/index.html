@@ -5,8 +5,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2314264a'/%3E%3Cpath d='M16 4l10 24H6z' fill='%23d4a23a'/%3E%3C/svg%3E">
 <link rel="preload" href="../../assets/fonts/lora-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/style.css"></head>
-<body>
-<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><span>Enigma 7 de 26</span></header>
+<body data-n="7">
+<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><nav class="menu"><a href="../../">Índice</a><a href="../../expediente/">Expediente</a><a href="../../cartucho/">Tu cartucho</a></nav></header>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <main class="wrap">
 <section class="hero" aria-label="Cabecera del enigma">
@@ -23,19 +23,29 @@
 </section>
 <section class="sheet" aria-labelledby="h-e"><h2 id="h-e"><i aria-hidden="true">𓁹</i>Evidencia</h2>
 <figure class="ev"><div class="doc libreta"><div class="cab">Hoja arrancada de la libreta del Dr. Fawzi</div><table><tr><td class="dig">٠</td><td class="dig">١</td><td class="dig">٢</td><td class="dig">٣</td><td class="dig">٤</td><td class="dig">٥</td><td class="dig">٦</td><td class="dig">٧</td><td class="dig">٨</td><td class="dig">٩</td></tr><tr><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr></table><p class="firma-nota">«Y esta marca en forma de gancho es la firma de Mahmud.»</p></div><figcaption><b>Las cifras del doctor Fawzi</b>Las dos filas que Fawzi escribe para que puedas leer las horas del cuaderno de guardia.</figcaption></figure></section>
+<section class="sheet" aria-labelledby="h-c"><h2 id="h-c"><i aria-hidden="true">𓂀</i>Comprueba tu respuesta</h2>
+<p class="nota-c">Opcional. Escribe lo que tienes en tu hoja de resolución: la web te dice si vas bien sin enseñarte la solución.</p>
+<form id="comprobar" class="comp" data-hp="71ed4674a526c0b298c683bdf5cf6c2ce65e2e668d1b57b56ece1a71282e8c7e" data-hc="e19b949f6008751fa82042645381345ca2f53325d7de915e4b16f19a7c8d8995" autocomplete="off">
+<label>Palabra-llave<input id="palabra" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><label>Cifra<input id="cifra" inputmode="numeric" autocomplete="off" spellcheck="false"></label>
+<button type="submit">Comprobar</button></form>
+<p id="veredicto" class="veredicto" aria-live="polite"></p>
+<div id="marcador" class="marcador" aria-live="polite"></div></section>
 <section class="sheet hints" aria-labelledby="h-p"><h2 id="h-p"><i aria-hidden="true">𓋹</i>Pistas</h2>
-<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden.</p>
-<details><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>٢ es 2, ٣ es 3, ١ es 1 y ٠ es</p><p>0. La primera línea dice 21:00.</p></div></details>
-<details><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Las líneas con cifras tapadas son &quot;y media&quot; o &quot;en punto&quot; según el ritmo: 22:30 y 00:00. La que se sale del ritmo tiene un 1 en los minutos.</p></div></details>
-<details class="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
+<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden. Cada pista que abras antes de acertar te cuesta un escarabajo.</p>
+<details data-k="p1"><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>٢ es 2, ٣ es 3, ١ es 1 y ٠ es</p><p>0. La primera línea dice 21:00.</p></div></details>
+<details data-k="p2"><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Las líneas con cifras tapadas son &quot;y media&quot; o &quot;en punto&quot; según el ritmo: 22:30 y 00:00. La que se sale del ritmo tiene un 1 en los minutos.</p></div></details>
+<details class="sol" data-k="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
 <div class="grid"><div><span class="k">Cifra</span><div class="v">20</div><div class="nota">23:30 − 23:10 = 20</div></div>
 <div><span class="k">Palabra-llave</span><div class="v">GUARDIA</div></div></div>
 <p>21:00 ronda; 21:30 empieza el viento; 22:00 recibe la saca; 22:30 sin novedad; 23:00 ronda por el almacén, cajas cerradas; 23:10 Whitcombe pasa hacia la tumba (la única fuera del ritmo); 23:30 sin novedad, sin firma (escrita después); 00:00 y 00:30 sin novedad; 05:30 entrega la guardia.</p></div></details>
 <details class="sobre"><summary><span class="flap" aria-hidden="true"></span><svg class="lacre" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="lw" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#d0473b"/><stop offset=".55" stop-color="#9e1f1a"/><stop offset="1" stop-color="#5e0d0a"/></radialGradient><radialGradient id="li" cx="60%" cy="65%" r="60%"><stop offset="0" stop-color="#8a1813"/><stop offset="1" stop-color="#6d110d"/></radialGradient></defs><path fill="url(#lw)" d="M50 3c8 0 11 4 17 6s12 1 16 7 1 10 4 16 9 9 8 17-7 10-8 17 2 12-4 17-11 2-17 6-9 8-16 8-10-5-17-8-12 0-16-6-1-11-4-17-8-8-8-15 6-11 7-17-1-12 4-17 11-3 17-7 9-7 17-7z"/><circle cx="50" cy="51" r="31" fill="url(#li)" stroke="#c0453a" stroke-width="1.2"/><circle cx="50" cy="51" r="26.5" fill="none" stroke="#5e0d0a" stroke-width="1.4" stroke-dasharray="2 2.2"/><text x="50" y="64" text-anchor="middle" font-family="Jeroglificos" font-size="36" fill="#f2a493" stroke="#4d0907" stroke-width=".6">𓅃</text></svg><span class="lbl">Desenlace<small>Sobre sellado · ábrelo solo después de resolver</small></span></summary><div class="carta"><p>A las 23:10, Harlan Whitcombe pasó delante del puesto de guardia camino de la tumba, con su lámpara y su cámara. Fue la última vez que alguien lo vio con vida. Veinte minutos después, Mahmud escribió &quot;sin novedad&quot;… más tarde, y sin firmar. Esa noche, antes de acostarte, cierras tu caja de registro con dos vueltas de llave. A través de la lona oyes el viento y, una vez, pasos sobre la arena que se alejan hacia el laboratorio de Marchetti. Piensas que será Mahmud haciendo la ronda.</p></div></details>
+
+<details class="saber"><summary><span class="ico" aria-hidden="true">𓏞</span><span>Saber más · Las cifras del cuaderno de Mahmud<small>La historia real detrás del enigma</small></span></summary><div class="in"><p>Las cifras que escribe Mahmud (٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩) son los llamados números arábigos orientales. Tienen el mismo origen que los nuestros, el sistema decimal indio, y en Egipto hoy se usan las dos familias, a menudo una al lado de la otra.</p><p>Aunque el árabe se lee de derecha a izquierda, los números se escriben con la cifra de mayor valor a la izquierda, igual que nosotros. Algunos de los ejemplos fechados más antiguos de estas cifras vienen precisamente de Egipto, de los años 873 y 874, y ya muestran formas que luego se separarían en las dos familias.</p><p class="fuentes-t">Fuentes</p><ul class="fuentes"><li><a href="https://en.wikipedia.org/wiki/Eastern_Arabic_numerals" target="_blank" rel="noopener">Wikipedia · Eastern Arabic numerals</a></li><li><a href="https://en.wikipedia.org/wiki/Arabic_numerals" target="_blank" rel="noopener">Wikipedia · Arabic numerals</a></li></ul></div></details>
 <p class="back">Cuando hayas leído el desenlace, vuelve al libro para seguir la historia.</p>
 <nav class="nav"><a href="../06/">← Enigma 6</a><a href="../../">Índice</a><a href="../08/">Enigma 8 →</a></nav>
 </section>
 </main>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <footer class="foot">Servicio de Antigüedades de Egipto · Documento de campo</footer>
+<script src="../../assets/juego.js"></script>
 </body></html>

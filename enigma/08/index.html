@@ -5,8 +5,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2314264a'/%3E%3Cpath d='M16 4l10 24H6z' fill='%23d4a23a'/%3E%3C/svg%3E">
 <link rel="preload" href="../../assets/fonts/lora-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/style.css"></head>
-<body>
-<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><span>Enigma 8 de 26</span></header>
+<body data-n="8">
+<header class="top"><a href="../../">Expedición Ashby · Álbum del Uadi de los Halcones · 1923</a><nav class="menu"><a href="../../">Índice</a><a href="../../expediente/">Expediente</a><a href="../../cartucho/">Tu cartucho</a></nav></header>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <main class="wrap">
 <section class="hero" aria-label="Cabecera del enigma">
@@ -23,19 +23,29 @@
 </section>
 <section class="sheet" aria-labelledby="h-e"><h2 id="h-e"><i aria-hidden="true">𓁹</i>Evidencia</h2>
 <figure class="ev"><div class="doc impreso"><div class="cab">Reglas del senet</div><ol><li>El tablero tiene 30 casillas y se recorre en forma de S: de la 1 a la 10 de izquierda a derecha en la fila de arriba; de la 11 a la 20 de derecha a izquierda en la fila del medio; de la 21 a la 30 de izquierda a derecha en la fila de abajo.</li><li>Se tiran cuatro palillos con una cara blanca y otra oscura. Avanzas tantas casillas como caras blancas salgan. Si no sale ninguna blanca, avanzas 5.</li><li>Casa de la Belleza (26). Nadie puede pasar de la casilla 26 sin caer exactamente en ella. Si una tirada te haría pasarla, esa tirada se pierde y no te mueves.</li><li>Casa del Agua (27). Quien cae en la 27 se ahoga y vuelve a la casilla 15, la Casa del Renacer.</li></ol></div><figcaption><b>La tarjeta de reglas de Ada</b>Venía con el senet de juguete que Ada compró en el bazar de Luxor. Estaba impresa en inglés.</figcaption></figure></section>
+<section class="sheet" aria-labelledby="h-c"><h2 id="h-c"><i aria-hidden="true">𓂀</i>Comprueba tu respuesta</h2>
+<p class="nota-c">Opcional. Escribe lo que tienes en tu hoja de resolución: la web te dice si vas bien sin enseñarte la solución.</p>
+<form id="comprobar" class="comp" data-hp="70aaa37f764de6b883dd4c8e774d494122dc3a8f0dfbc441dd8f1e0e489e60d0" data-hc="26b394d201af847867bc8805b59655abd6fbe47711bfebab18b0b4bec7573327" autocomplete="off">
+<label>Palabra-llave<input id="palabra" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><label>Cifra<input id="cifra" inputmode="numeric" autocomplete="off" spellcheck="false"></label>
+<button type="submit">Comprobar</button></form>
+<p id="veredicto" class="veredicto" aria-live="polite"></p>
+<div id="marcador" class="marcador" aria-live="polite"></div></section>
 <section class="sheet hints" aria-labelledby="h-p"><h2 id="h-p"><i aria-hidden="true">𓋹</i>Pistas</h2>
-<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden.</p>
-<details><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>Pasa primero las caras blancas a casillas: 3, 5, 4, 4, 3, 1 y</p><p>1. La segunda tirada vale 5 porque no salió ninguna blanca.</p></div></details>
-<details><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Después de la cuarta tirada la pieza está en la 25. Con un 3 pasaría de la 26 sin caer en ella: esa tirada se pierde.</p></div></details>
-<details class="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
+<p>Intenta resolverlo primero. Abre solo lo que necesites, en este orden. Cada pista que abras antes de acertar te cuesta un escarabajo.</p>
+<details data-k="p1"><summary><span class="n">1</span>Pista 1<small>&nbsp;· suave</small></summary><div class="in"><p>Pasa primero las caras blancas a casillas: 3, 5, 4, 4, 3, 1 y</p><p>1. La segunda tirada vale 5 porque no salió ninguna blanca.</p></div></details>
+<details data-k="p2"><summary><span class="n">2</span>Pista 2<small>&nbsp;· fuerte</small></summary><div class="in"><p>Después de la cuarta tirada la pieza está en la 25. Con un 3 pasaría de la 26 sin caer en ella: esa tirada se pierde.</p></div></details>
+<details class="sol" data-k="sol"><summary><span class="n">3</span><span>Solución<small>Spoiler si no lo has intentado</small></span></summary><div class="in">
 <div class="grid"><div><span class="k">Cifra</span><div class="v">15</div></div>
 <div><span class="k">Palabra-llave</span><div class="v">CERILLA</div></div></div>
 <p>9 → 12 → 17 → 21 → 25 → 25 (la quinta tirada se pierde) → 26 → 27, Casa del Agua, que la devuelve a la 15. Quien olvide la regla de la Casa de la Belleza llegará a la 30, y esa tapita no se mueve.</p></div></details>
 <details class="sobre"><summary><span class="flap" aria-hidden="true"></span><svg class="lacre" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="lw" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#d0473b"/><stop offset=".55" stop-color="#9e1f1a"/><stop offset="1" stop-color="#5e0d0a"/></radialGradient><radialGradient id="li" cx="60%" cy="65%" r="60%"><stop offset="0" stop-color="#8a1813"/><stop offset="1" stop-color="#6d110d"/></radialGradient></defs><path fill="url(#lw)" d="M50 3c8 0 11 4 17 6s12 1 16 7 1 10 4 16 9 9 8 17-7 10-8 17 2 12-4 17-11 2-17 6-9 8-16 8-10-5-17-8-12 0-16-6-1-11-4-17-8-8-8-15 6-11 7-17-1-12 4-17 11-3 17-7 9-7 17-7z"/><circle cx="50" cy="51" r="31" fill="url(#li)" stroke="#c0453a" stroke-width="1.2"/><circle cx="50" cy="51" r="26.5" fill="none" stroke="#5e0d0a" stroke-width="1.4" stroke-dasharray="2 2.2"/><text x="50" y="64" text-anchor="middle" font-family="Jeroglificos" font-size="36" fill="#f2a493" stroke="#4d0907" stroke-width=".6">𓅃</text></svg><span class="lbl">Desenlace<small>Sobre sellado · ábrelo solo después de resolver</small></span></summary><div class="carta"><p>La tapita de la casilla 15, la Casa del Renacer, se levanta con la uña. Debajo hay un pasador de bronce del tamaño de un alfiler. Cuando lo empujas, algo hace clic dentro de la caja y el cajón se desliza hacia ti. Está forrado de lino amarillento. En el centro hay un hueco tallado con la forma exacta de un escarabajo grande. Vacío. Y en una esquina, medio escondida entre los pliegues del lino, una cerilla quemada. No es egipcia. Es una cerilla de cera inglesa, de las que se venden en cajitas de lata en cualquier estanco de Londres. Ada la mira y se le borra la sonrisa.</p><p>—Alguien ha jugado esta partida antes que nosotros. Mahmud no dice nada. Guardas la cerilla en un sobre de registro, lo cierras y escribes la fecha.</p></div></details>
+
+<details class="saber"><summary><span class="ico" aria-hidden="true">𓏞</span><span>Saber más · El senet, el juego de Nefer<small>La historia real detrás del enigma</small></span></summary><div class="in"><p>El senet se jugaba en un tablero de 30 casillas en tres filas de diez, recorrido en forma de S, y en lugar de dados se lanzaban palillos con una cara clara y otra oscura.</p><p>Sus reglas originales no se han conservado. Las que se usan hoy son reconstrucciones de investigadores como Timothy Kendall y R. C. Bell, basadas en fragmentos de textos y en los tableros encontrados. En ellas la casilla 15 es la Casa del Renacer, la 26 la Casa de la Belleza o de la Felicidad y la 27 la Casa del Agua, que devuelve la pieza a la 15, como en el cofre de Nefer.</p><p class="fuentes-t">Fuentes</p><ul class="fuentes"><li><a href="https://en.wikipedia.org/wiki/Senet" target="_blank" rel="noopener">Wikipedia · Senet</a></li><li><a href="https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/education/educational-resources/games/Senet%20Instructions.pdf" target="_blank" rel="noopener">Kelsey Museum (Universidad de Míchigan) · Instrucciones del senet</a></li><li><a href="https://ees.ac.uk/asset/80769C70-B728-497B-A2AB9ED1C5CA47A5" target="_blank" rel="noopener">Egypt Exploration Society · Senet</a></li></ul></div></details>
 <p class="back">Cuando hayas leído el desenlace, vuelve al libro para seguir la historia.</p>
 <nav class="nav"><a href="../07/">← Enigma 7</a><a href="../../">Índice</a><a href="../09/">Enigma 9 →</a></nav>
 </section>
 </main>
 <div class="frieze" aria-hidden="true">𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄𓋹𓊽𓋴𓆄</div>
 <footer class="foot">Servicio de Antigüedades de Egipto · Documento de campo</footer>
+<script src="../../assets/juego.js"></script>
 </body></html>
