@@ -259,3 +259,6 @@ details.clave summary{cursor:pointer;font:700 14px var(--mono);color:var(--faien
 .desglose{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .desglose span{display:flex;align-items:center;gap:8px;padding:4px 10px;background:#fffaf0;border:1px solid rgba(110,86,54,.4);font:14px var(--mono)}
 .desglose .h{font:26px/1 var(--hiero);color:var(--lapis2)}
+
+.btn-dl{display:inline-block;font:700 15px var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:14px 22px;background:var(--lapis);color:var(--gold2);border:2px solid var(--gold);text-decoration:none}
+.btn-dl:hover{background:var(--lapis2)}
